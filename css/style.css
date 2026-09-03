@@ -29,14 +29,11 @@ html * {
 	--gk-logo-badge-bg: #ffffff;
 	--gk-logo-badge-border: #d1dbe7;
 	--gk-logo-badge-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
-	--gk-logo-plate-bg: #f6f9fd;
-	--gk-logo-plate-border: #d8e1ec;
 	--gk-profile-link-cv-bg: #7b8794;
 	--gk-profile-link-email-bg: #d14836;
 	--gk-profile-link-github-bg: #24292f;
 	--gk-profile-link-x-bg: #111111;
 	--gk-profile-link-bsky-bg: #0a7bff;
-	--gk-profile-link-discord-bg: #5865f2;
 	--gk-chip-bg: #eef3f9;
 	--gk-chip-border: #d4dde8;
 	--gk-chip-text: #314152;
@@ -70,14 +67,11 @@ html * {
 		--gk-logo-badge-bg: #ffffff;
 		--gk-logo-badge-border: #c7d3e2;
 		--gk-logo-badge-shadow: 0 2px 10px rgba(0, 0, 0, 0.22);
-		--gk-logo-plate-bg: #f7fbff;
-		--gk-logo-plate-border: #d2deec;
 		--gk-profile-link-cv-bg: #6f7b88;
 		--gk-profile-link-email-bg: #cc4637;
 		--gk-profile-link-github-bg: #1b1f24;
 		--gk-profile-link-x-bg: #000000;
 		--gk-profile-link-bsky-bg: #0a70e8;
-		--gk-profile-link-discord-bg: #4f5be0;
 		--gk-chip-bg: #2a323c;
 		--gk-chip-border: #445161;
 		--gk-chip-text: #d8e1ee;
@@ -121,10 +115,6 @@ h2 {
 	font-size: 1.3em;
 }
 
-.hackme h2 {
-	font-family: 'Unica One';
-}
-
 a {
 	color: var(--gk-link);
 	text-decoration: none;
@@ -143,53 +133,6 @@ a {
 	content: '';
 	display: table;
 	clear: both;
-}
-
-#gk-intro {
-	color: white;
-	padding-bottom: 10px;
-	text-align: center;
-	background-repeat: no-repeat;
-	background-size: 100% ;
-	font-size: 1.4em;
-	text-shadow: 2px 2px #000000;
-	min-height: 700px;
-}
-
-.index {
-	background: url("../img/me_back.jpg");
-}
-.hackme {
-	background: url("../img/hackme.jpg");
-}
-
-#gk-intro .gk-left,
-#gk-intro .gk-right {
-	width: 30%;
-	margin: 0 auto;
-	margin-left: 25px;
-	padding: 15px;
-	display: inline-block;
-	line-height: 1.4em;
-	text-align: justify;
-	vertical-align: top;
-}
-
-#gk-intro .gk-left { width: 25%; }
-#gk-intro .gk-right { width: 35%; }
-
-.hackme .gk-left,
-.hackme .gk-right {
-	width: 35%;
-}
-
-.hackme .gk-left,
-#gk-intro .gk-right {
-	background: rgba(0, 0, 0, 0.5);
-}
-
-#gk-intro p:not(:last-child) {
-	margin-bottom: 20px;
 }
 
 #gk-timeline {
@@ -343,10 +286,6 @@ a {
 
 .gk-profile-link-bsky {
 	background: var(--gk-profile-link-bsky-bg);
-}
-
-.gk-profile-link-discord {
-	background: var(--gk-profile-link-discord-bg);
 }
 
 .gk-profile-links-mobile {
@@ -629,23 +568,6 @@ ol {
 ol li {
 	margin-bottom: 20px;
 	text-align: justify;
-}
-
-.bountyHead {
-	text-align: center;
-}
-
-.bountyHead img {
-	width: 40%;
-}
-
-.bounty div:last-child {
-	background-color: #666666;
-	width: 100%;
-	padding: 10px;
-	margin-top: 5px;
-	font-weight: bold;
-	font-size: 1.3em;
 }
 
 a svg {
