@@ -4,6 +4,7 @@
 	<!-- Vertical Timeline based on https://codyhouse.co/gem/vertical-timeline/ -->
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="color-scheme" content="light dark">
 	<link href='http://fonts.googleapis.com/css?family=Droid+Serif|Open+Sans:400,700' rel='stylesheet' type='text/css'>
 	<link rel="stylesheet" href="css/reset.css">
 	<link rel="stylesheet" href="css/style.css">
@@ -70,7 +71,7 @@
 		</div>
 		<div class="gk-timeline-content">
 			<h2><img src="img/coder.png" style="height: 64px; display: block-inline;"/></h2>
-			<p><a href="https://relational.ai/"><img src="img/relationalai.png" alt="Picture" style="height: 64px;"></a></p>
+			<p class="gk-logo-row"><a class="gk-logo gk-logo-rel" href="https://relational.ai/"><img src="img/relationalai.png" alt="relationalAI"></a></p>
 			<span class="gk-date">Sep 2021 - Present</span>
 		</div>
 	</div>
@@ -82,7 +83,11 @@
 		<div class="gk-timeline-content">
 			<h2><a href="https://gkastrinis.github.io/pdf/PhD_Thesis.pdf">Explorations in Static Pointer Analysis: Adaptive Scalability and Strong Guarantees</a></h2>
 			<h3>Ph.D. Dissertation</h3>
-			<p><a href="https://gkastrinis.github.io/pdf/PhD_Thesis.pdf"><img src="img/phd.png" style="height: 64px;"></a> <a href="https://docs.google.com/presentation/d/1IcJ2ctnoRpnc52nn0mYBwtjxpFEPE_ht6xj_BJDk9NE/edit?usp=sharing"><img src="img/slides-c.svg"></a> <a href="https://youtu.be/pjSjyGaO5WI"><img src="img/youtube.png" style="height: 64px;"></a></p>
+			<ul class="gk-resources" aria-label="Related resources">
+				<li><a href="https://gkastrinis.github.io/pdf/PhD_Thesis.pdf" title="Thesis"><img src="img/phd.png" alt="Thesis"></a></li>
+				<li><a href="https://docs.google.com/presentation/d/1IcJ2ctnoRpnc52nn0mYBwtjxpFEPE_ht6xj_BJDk9NE/edit?usp=sharing" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
+				<li><a href="https://youtu.be/pjSjyGaO5WI" title="Video"><img src="img/youtube.png" alt="Video"></a></li>
+			</ul>
 			<span class="gk-date">Jul 2020</span>
 		</div>
 	</div>
@@ -106,12 +111,30 @@
 			<h2><a href="https://gkastrinis.github.io/pdf/ecoop18-sound-may-preprint.pdf">Defensive Points-To Analysis: Effective Soundness via Laziness</a></h2>
 			<h3><a href="https://2018.ecoop.org/home">ECOOP</a></h3>
 			<p>Yannis Smaragdakis, George Kastrinis</p><p><img src="img/award.png" title="Distinguished Paper Award" alt="Picture"></p>
-			<p></p>
+			<span class="gk-date">Jul 2018</span>
+		</div>
+	</div>
+
+	<div class="gk-timeline-block">
+		<div class="gk-timeline-img gk-pub">
+			<img src="img/pub.svg" alt="Picture">
+		</div>
+		<div class="gk-timeline-content">
 			<h2><a href="https://gkastrinis.github.io/pdf/ecoop18-string-coloring-preprint.pdf">Efficient Reflection String Analysis via Graph Coloring</a></h2>
 			<h3><a href="https://2018.ecoop.org/home">ECOOP</a></h3>
-			<p>Neville Grech, George Kastrinis, Yannis Smaragdakis</p><p><a href="https://gkastrinis.github.io/pdf/ecoop18-coloring.pdf"><img src="img/slides-c.svg" alt="Picture"></a></p>
+			<p>Neville Grech, George Kastrinis, Yannis Smaragdakis</p>
+			<ul class="gk-resources" aria-label="Related resources">
+				<li><a href="https://gkastrinis.github.io/pdf/ecoop18-coloring.pdf" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
+			</ul>
 			<span class="gk-date">Jul 2018</span>
-			<p></p>
+		</div>
+	</div>
+
+	<div class="gk-timeline-block">
+		<div class="gk-timeline-img gk-pub">
+			<img src="img/pub.svg" alt="Picture">
+		</div>
+		<div class="gk-timeline-content">
 			<h2><a href="https://gkastrinis.github.io/pdf/issta18main-p92-p-17d2c7f-36963-final.pdf">Static Analysis of Java Dynamic Proxies</a></h2>
 			<h3><a href="https://conf.researchr.org/home/issta-2018">ISSTA</a></h3>
 			<p>George Fourtounis, George Kastrinis, Yannis Smaragdakis</p>
@@ -126,7 +149,10 @@
 		<div class="gk-timeline-content">
 			<h2><a href="https://gkastrinis.github.io/pdf/must-alias-cc18.pdf">An Efficient Data Structure for Must-Alias Analysis</a></h2>
 			<h3><a href="https://cc-conference.github.io/18/">CC</a></h3>
-			<p>George Kastrinis, George Balatsouras, Kostas Ferles, Nefeli Prokopaki-Kostopoulou, Yannis Smaragdakis</p><p><a href="https://gkastrinis.github.io/pdf/cc2018-must.pdf"><img src="img/slides-c.svg" alt="Picture"></a></p>
+			<p>George Kastrinis, George Balatsouras, Kostas Ferles, Nefeli Prokopaki-Kostopoulou, Yannis Smaragdakis</p>
+			<ul class="gk-resources" aria-label="Related resources">
+				<li><a href="https://gkastrinis.github.io/pdf/cc2018-must.pdf" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
+			</ul>
 			<span class="gk-date">Feb 2018</span>
 		</div>
 	</div>
@@ -202,7 +228,7 @@
 		</div>
 		<div class="gk-timeline-content">
 			<h2>Internship</h2>
-			<p><a href="http://research.microsoft.com/"><img src="img/msr.jpg" alt="Picture"></a></p>
+			<p class="gk-logo-row"><a class="gk-logo gk-logo-badge" href="http://research.microsoft.com/"><img src="img/msr.jpg" alt="Microsoft Research"></a></p>
 			<span class="gk-date">Jul-Oct 2014</span>
 		</div>
 	</div>
@@ -214,7 +240,10 @@
 		<div class="gk-timeline-content">
 			<h2><a href="https://gkastrinis.github.io/pdf/introspective-pldi14.pdf">Introspective Analysis: Context-Sensitivity, Across the Board</a></h2>
 			<h3><a href="http://conferences.inf.ed.ac.uk/pldi2014/">PLDI</a></h3>
-			<p>Yannis Smaragdakis, George Kastrinis, George Balatsouras</p><p><a href="http://cgi.di.uoa.gr/~smaragd/pldi14ae/pldi14-ae.tgz"><img src="img/file-c.svg" alt="Picture"></a></p>
+			<p>Yannis Smaragdakis, George Kastrinis, George Balatsouras</p>
+			<ul class="gk-resources" aria-label="Related resources">
+				<li><a href="http://cgi.di.uoa.gr/~smaragd/pldi14ae/pldi14-ae.tgz" title="Artifact"><img src="img/file-c.svg" alt="Artifact"></a></li>
+			</ul>
 			<span class="gk-date">Jun 2014</span>
 		</div>
 	</div>
@@ -237,7 +266,7 @@
 		</div>
 		<div class="gk-timeline-content">
 			<h2>Internship</h2>
-			<p><a href="http://www.logicblox.com/"><img src="img/logicblox.png" alt="Picture"></a></p>
+			<p class="gk-logo-row"><a class="gk-logo gk-logo-badge" href="http://www.logicblox.com/"><img src="img/logicblox.png" alt="LogicBlox"></a></p>
 			<span class="gk-date">Jun-Oct 2013</span>
 		</div>
 	</div>
@@ -249,7 +278,11 @@
 		<div class="gk-timeline-content">
 			<h2><a href="https://gkastrinis.github.io/pdf/pldi246-kastrinis.pdf">Hybrid Context-Sensitivity for Points-To Analysis</a></h2>
 			<h3><a href="http://pldi2013.ucombinator.org/">PLDI</a></h3>
-			<p>George Kastrinis, Yannis Smaragdakis</p><p><a href="https://gkastrinis.github.io/pdf/pldi2013-hybrid.pdf"><img src="img/slides-c.svg" alt="Picture"></a> <a href="https://gkastrinis.github.io/pdf/pldi2013-hybrid-poster.pdf"><img src="img/poster-c.svg" alt="Picture"></a></p>
+			<p>George Kastrinis, Yannis Smaragdakis</p>
+			<ul class="gk-resources" aria-label="Related resources">
+				<li><a href="https://gkastrinis.github.io/pdf/pldi2013-hybrid.pdf" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
+				<li><a href="https://gkastrinis.github.io/pdf/pldi2013-hybrid-poster.pdf" title="Poster"><img src="img/poster-c.svg" alt="Poster"></a></li>
+			</ul>
 			<span class="gk-date">Jun 2013</span>
 		</div>
 	</div>
@@ -261,7 +294,10 @@
 		<div class="gk-timeline-content">
 			<h2><a href="https://gkastrinis.github.io/pdf/cc13-exceptions.pdf">Efficient and Effective Handling of Exceptions in Java Points-To Analysis</a></h2>
 			<h3><a href="http://www.etaps.org/index.php/2013/cc">CC</a></h3>
-			<p>George Kastrinis, Yannis Smaragdakis</p><p><a href="https://gkastrinis.github.io/pdf/cc13-exceptions-slides.pdf"><img src="img/slides-c.svg" alt="Picture"></a></p>
+			<p>George Kastrinis, Yannis Smaragdakis</p>
+			<ul class="gk-resources" aria-label="Related resources">
+				<li><a href="https://gkastrinis.github.io/pdf/cc13-exceptions-slides.pdf" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
+			</ul>
 			<span class="gk-date">Mar 2013</span>
 		</div>
 	</div>
@@ -308,7 +344,11 @@
 		<div class="gk-timeline-content">
 			<h2>Web Development Tutorial</h2>
 			<h3><a href="https://foss.uoa.gr/">FOSS UoA</a></h3>
-			<p>PHP - PHP, MySQL</p><p><a href="https://gkastrinis.github.io/pdf/foss-uoa/foss_web_pt1__2011_12_09.zip"><img src="img/file-c.svg" alt="Picture"></a> <a href="https://gkastrinis.github.io/pdf/foss-uoa/foss_web_pt2__2011_12_16.zip"><img src="img/file-c.svg" alt="Picture"></a></p>
+			<p>PHP - PHP, MySQL</p>
+			<ul class="gk-resources" aria-label="Related resources">
+				<li><a href="https://gkastrinis.github.io/pdf/foss-uoa/foss_web_pt1__2011_12_09.zip" title="Part 1 files"><img src="img/file-c.svg" alt="Part 1 files"></a></li>
+				<li><a href="https://gkastrinis.github.io/pdf/foss-uoa/foss_web_pt2__2011_12_16.zip" title="Part 2 files"><img src="img/file-c.svg" alt="Part 2 files"></a></li>
+			</ul>
 			<span class="gk-date">Dec 2011</span>
 		</div>
 	</div>
@@ -332,7 +372,11 @@
 		<div class="gk-timeline-content">
 			<h2>Web Development Tutorial</h2>
 			<h3><a href="https://foss.uoa.gr/">FOSS UoA</a></h3>
-			<p>CSS - PHP, MySQL</p><p><a href="https://gkastrinis.github.io/pdf/foss-uoa/foss_css_27-11-2009.zip"><img src="img/file-c.svg" alt="Picture"></a> <a href="https://gkastrinis.github.io/pdf/foss-uoa/foss_mysql_11-12-2009.zip"><img src="img/file-c.svg" alt="Picture"></a></p>
+			<p>CSS - PHP, MySQL</p>
+			<ul class="gk-resources" aria-label="Related resources">
+				<li><a href="https://gkastrinis.github.io/pdf/foss-uoa/foss_css_27-11-2009.zip" title="CSS files"><img src="img/file-c.svg" alt="CSS files"></a></li>
+				<li><a href="https://gkastrinis.github.io/pdf/foss-uoa/foss_mysql_11-12-2009.zip" title="MySQL files"><img src="img/file-c.svg" alt="MySQL files"></a></li>
+			</ul>
 			<span class="gk-date">Dec 2009</span>
 		</div>
 	</div>
