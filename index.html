@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 	<!-- Vertical Timeline based on https://codyhouse.co/gem/vertical-timeline/ -->
 	<meta charset="UTF-8">
@@ -9,400 +9,260 @@
 	<link rel="stylesheet" href="css/reset.css">
 	<link rel="stylesheet" href="css/style.css">
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Unica+One"/>
-	<script src="js/modernizr.js"></script>
 
 	<title>George Kastrinis</title>
 </head>
 <body>
 
-<section id="gk-timeline" class="gk-container">
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-info">
-			<img src="img/person.svg" alt="Profile">
-			<div class="gk-profile-links" aria-label="Profile links">
-				<a class="gk-profile-link gk-profile-link-cv" href="https://gkastrinis.github.io/pdf/gkastrinis.pdf" title="CV"><img src="img/cv.png" alt="CV"></a>
-				<a class="gk-profile-link gk-profile-link-github" href="https://github.com/gkastrinis" title="GitHub"><img src="img/octocat.png" alt="GitHub"></a>
-				<a class="gk-profile-link gk-profile-link-x" href="https://x.com/gkastrinis" title="X">
-					<svg viewBox="0 0 24 24" aria-hidden="true"><g><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></g></svg>
-				</a>
-				<a class="gk-profile-link gk-profile-link-bsky" href="https://bsky.app/profile/gkastrinis.bsky.social" title="Bluesky">
-					<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13.873 3.805C21.21 9.332 29.103 20.537 32 26.55v15.882c0-.338-.13.044-.41.867-1.512 4.456-7.418 21.847-20.923 7.944-7.111-7.32-3.819-14.64 9.125-16.85-7.405 1.264-15.73-.825-18.014-9.015C1.12 23.022 0 8.51 0 6.55 0-3.268 8.579-.182 13.873 3.805ZM50.127 3.805C42.79 9.332 34.897 20.537 32 26.55v15.882c0-.338.13.044.41.867 1.512 4.456 7.418 21.847 20.923 7.944 7.111-7.32 3.819-14.64-9.125-16.85 7.405 1.264 15.73-.825 18.014-9.015C62.88 23.022 64 8.51 64 6.55c0-9.818-8.578-6.732-13.873-2.745Z"></path></svg>
-				</a>
-				<a class="gk-profile-link gk-profile-link-email" href="mailto:george.kast@gmail.com?Subject=[Contact]Hi%20George" title="Gmail"><img src="img/gmail.svg" alt="Gmail"></a>
+<header class="gk-site-header gk-container" id="top">
+	<a class="gk-site-name" href="#about">George Kastrinis, PhD</a>
+	<nav class="gk-site-nav" aria-label="Main navigation">
+		<a href="#about">About</a>
+		<a href="#projects">Projects</a>
+		<a href="#publications">Publications</a>
+	</nav>
+</header>
+
+<main>
+	<div class="gk-page-sections gk-container">
+		<section class="gk-draft-section" id="about">
+			<h1>Senior Software Engineer · Compiler Engineering &amp; Programming Languages</h1>
+			<div class="gk-about-copy">
+				<p>I’m a senior software engineer specializing in programming languages, compiler engineering, and language infrastructure, with over five years of industry experience at <a href="https://www.relational.ai/">RelationalAI</a>, where I have worked since September 2021.</p>
+				<p>At RelationalAI, I work on PyRel, its Python library and DSL, and on Rel itself. My work spans Python language syntax and semantics, compilation into an internal metamodel IR, and compiler frontend engineering in C++ with ANTLR. I also contribute to Rel’s language design. The Rel paper was recognized with the 2026 SIGMOD Research Highlight Award.</p>
+				<p>I have a PhD from the <a href="https://en.uoa.gr/">University of Athens</a>, where my research focused on static program analysis, programming languages, and Datalog-based specifications. I worked with Prof. <a href="https://yanniss.github.io/">Yannis Smaragdakis</a> at <a href="https://plast-lab.github.io/">PLaST</a>.</p>
+				<p class="gk-about-links"><a href="https://www.linkedin.com/in/george-kastrinis/">LinkedIn</a><span aria-hidden="true"> · </span><a href="pdf/gkastrinis.pdf">CV</a><span aria-hidden="true"> · </span><a href="https://github.com/gkastrinis">GitHub</a></p>
 			</div>
-		</div>
-		<div class="gk-timeline-content gk-me">
-			<h1>George Kastrinis<span class="gk-degree">, <a href="https://en.uoa.gr/">PhD</a></span></h1>
-			<p>Research Engineer @ <a href="https://www.relational.ai/">relationalAI</a> | PL + Static Analysis</p>
-			<div class="gk-profile-links-mobile" aria-label="Profile links">
-				<a class="gk-profile-link gk-profile-link-cv" href="https://gkastrinis.github.io/pdf/gkastrinis.pdf" title="CV"><img src="img/cv.png" alt="CV"></a>
-				<a class="gk-profile-link gk-profile-link-github" href="https://github.com/gkastrinis" title="GitHub"><img src="img/octocat.png" alt="GitHub"></a>
-				<a class="gk-profile-link gk-profile-link-x" href="https://x.com/gkastrinis" title="X">
-					<svg viewBox="0 0 24 24" aria-hidden="true"><g><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></g></svg>
-				</a>
-				<a class="gk-profile-link gk-profile-link-bsky" href="https://bsky.app/profile/gkastrinis.bsky.social" title="Bluesky">
-					<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13.873 3.805C21.21 9.332 29.103 20.537 32 26.55v15.882c0-.338-.13.044-.41.867-1.512 4.456-7.418 21.847-20.923 7.944-7.111-7.32-3.819-14.64 9.125-16.85-7.405 1.264-15.73-.825-18.014-9.015C1.12 23.022 0 8.51 0 6.55 0-3.268 8.579-.182 13.873 3.805ZM50.127 3.805C42.79 9.332 34.897 20.537 32 26.55v15.882c0-.338.13.044.41.867 1.512 4.456 7.418 21.847 20.923 7.944 7.111-7.32 3.819-14.64-9.125-16.85 7.405 1.264 15.73-.825 18.014-9.015C62.88 23.022 64 8.51 64 6.55c0-9.818-8.578-6.732-13.873-2.745Z"></path></svg>
-				</a>
-				<a class="gk-profile-link gk-profile-link-email" href="mailto:george.kast@gmail.com?Subject=[Contact]Hi%20George" title="Gmail"><img src="img/gmail.svg" alt="Gmail"></a>
+			<div class="gk-about-visual">
+				<img class="gk-about-photo" src="img/me/me4.jpg" alt="George Kastrinis">
+				<p class="gk-about-social-links"><a href="https://x.com/gkastrinis">X</a><span aria-hidden="true"> · </span><a href="https://bsky.app/profile/gkastrinis.bsky.social">Bluesky</a></p>
 			</div>
-			<p>My latest projects are the <a href="https://github.com/gkastrinis/panda">paNda</a> library and <a href="https://github.com/gkastrinis/jfactor">jFactor</a>. paNda aims to provide a programmable compiler for Datalog, whereas jFactor is a tool for extracting facts from Java Bytecode.</p>
-			<p><a href="https://github.com/gkastrinis/panda"><img src="img/panda_small.png" alt="paNda"></a>
-			<a href="https://github.com/gkastrinis/jfactor"><img src="img/jfactor.png" alt="jFactor"></a></p>
-			<ul class="gk-focus-chips" aria-label="Current focus">
-				<li><a href="https://bitbucket.org/yanniss/doop/src/master/">Doop</a></li>
-				<li>Pointer Analysis</li>
-				<li>Program Analysis</li>
-				<li>Datalog</li>
-				<li>Compilers</li>
-			</ul>
-			<img class="gk-profile-photo" src="img/me/me4.jpg" alt="George Kastrinis">
-		</div>
-	</div>
+		</section>
 
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-location">
-			<img src="img/location.svg" alt="Location">
+		<section class="gk-draft-section" id="projects">
+			<h2>Projects</h2>
+			<div class="gk-project-list">
+				<article class="gk-project">
+					<h3>PyRel: Python Library &amp; Language Frontend <span class="gk-project-status">· Industry work</span></h3>
+					<p class="gk-project-summary">PyRel is RelationalAI’s Python library, exposing Rel’s programming abstractions through a Python DSL.</p>
+					<p>I took ownership of the frontend following its initial development. My work includes evolving the DSL syntax and language constructs, defining their semantics, compiling the DSL into RelationalAI’s internal metamodel IR, and working on IR semantics.</p>
+					<p class="gk-project-tech">Python · DSL design · Language semantics · Intermediate representations</p>
+				</article>
+				<article class="gk-project">
+					<h3>Rel Compiler Frontend <span class="gk-project-status">· Industry work</span></h3>
+					<p class="gk-project-summary">Reimplemented Rel’s existing Tree-sitter parser as a C++/ANTLR frontend and integrated it with the downstream Julia compiler pipeline.</p>
+					<p>My contribution included parsing, AST construction, syntax diagnostics, Protobuf-based AST serialization, and integration with the existing compiler infrastructure.</p>
+					<p class="gk-project-tech">C++ · ANTLR · Protobuf · Julia</p>
+				</article>
+				<article class="gk-project gk-project-compact">
+					<h3><a href="https://github.com/gkastrinis/panda">paNda</a> <span class="gk-project-status">· Prototype · On hold</span></h3>
+					<p>An experimental parser and compiler for a Datalog dialect with richer orchestration capabilities, intended to emit <a href="https://www.souffle-lang.com/">Soufflé</a> code.</p>
+					<p class="gk-project-tech">Datalog · Soufflé</p>
+				</article>
+				<article class="gk-project gk-project-compact">
+					<h3><a href="https://github.com/gkastrinis/jfactor">jFactor</a> <span class="gk-project-status">· Prototype · On hold</span></h3>
+					<p>An experimental, Soot-like tool for extracting facts from Java bytecode for downstream program analysis. Its core logic was written in Datalog.</p>
+					<p class="gk-project-tech">Java bytecode · Datalog</p>
+				</article>
+			</div>
+		</section>
+	<section class="gk-publications-section" id="publications">
+		<h2>Publications</h2>
+		<div class="gk-publication-list">
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/rel-sigmod-pods25.pdf">Rel: A Programming Language for Relational Data</a><span class="gk-publication-award-separator" aria-hidden="true"> · </span><span class="gk-publication-award-label"><img class="gk-publication-award" src="img/award.png" alt="">2026 SIGMOD Research Highlight Award</span></h3>
+				<p class="gk-publication-venue"><a href="https://2025.sigmod.org/">SIGMOD/PODS</a></p>
+				<p class="gk-publication-authors">Molham Aref, Paolo Guagliardo, George Kastrinis, Leonid Libkin, Victor Marsault, Wim Martens, Mary McGrath, Filip Murlak, Nathaniel Nystrom, Liat Peterfreund, Allison Rogers, Cristina Sirangelo, Domagoj Vrgoc, David Zhao, Abdul Zreika</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">June 2025</time>
+			</div>
+		</article>
+		<article class="gk-publication gk-thesis">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/PhD_Thesis.pdf">Explorations in Static Pointer Analysis: Adaptive Scalability and Strong Guarantees</a></h3>
+				<p class="gk-publication-venue"><a href="http://www.di.uoa.gr/">Ph.D. Dissertation</a></p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">July 2020</time>
+				<ul class="gk-resources" aria-label="Related resources">
+							<li><a href="https://gkastrinis.github.io/pdf/PhD_Thesis.pdf" title="Thesis"><img src="img/phd.png" alt="Thesis"></a></li>
+							<li><a href="https://docs.google.com/presentation/d/1IcJ2ctnoRpnc52nn0mYBwtjxpFEPE_ht6xj_BJDk9NE/edit?usp=sharing" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
+							<li><a href="https://youtu.be/pjSjyGaO5WI" title="Video"><img src="img/youtube.png" alt="Video"></a></li>
+						</ul>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/ecoop18-sound-may-preprint.pdf">Defensive Points-To Analysis: Effective Soundness via Laziness</a><span class="gk-publication-award-separator" aria-hidden="true"> · </span><span class="gk-publication-award-label"><img class="gk-publication-award" src="img/award.png" alt="">Distinguished Paper Award</span></h3>
+				<p class="gk-publication-venue"><a href="https://2018.ecoop.org/home">ECOOP</a></p>
+				<p class="gk-publication-authors">Yannis Smaragdakis, George Kastrinis</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">July 2018</time>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/ecoop18-string-coloring-preprint.pdf">Efficient Reflection String Analysis via Graph Coloring</a></h3>
+				<p class="gk-publication-venue"><a href="https://2018.ecoop.org/home">ECOOP</a></p>
+				<p class="gk-publication-authors">Neville Grech, George Kastrinis, Yannis Smaragdakis</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">July 2018</time>
+				<ul class="gk-resources" aria-label="Related resources">
+							<li><a href="https://gkastrinis.github.io/pdf/ecoop18-coloring.pdf" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
+						</ul>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/issta18main-p92-p-17d2c7f-36963-final.pdf">Static Analysis of Java Dynamic Proxies</a></h3>
+				<p class="gk-publication-venue"><a href="https://conf.researchr.org/home/issta-2018">ISSTA</a></p>
+				<p class="gk-publication-authors">George Fourtounis, George Kastrinis, Yannis Smaragdakis</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">July 2018</time>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/must-alias-cc18.pdf">An Efficient Data Structure for Must-Alias Analysis</a></h3>
+				<p class="gk-publication-venue"><a href="https://cc-conference.github.io/18/">CC</a></p>
+				<p class="gk-publication-authors">George Kastrinis, George Balatsouras, Kostas Ferles, Nefeli Prokopaki-Kostopoulou, Yannis Smaragdakis</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">February 2018</time>
+				<ul class="gk-resources" aria-label="Related resources">
+							<li><a href="https://gkastrinis.github.io/pdf/cc2018-must.pdf" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
+						</ul>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/must-alias-soap17.pdf">A Datalog Model of Must-Alias Analysis</a></h3>
+				<p class="gk-publication-venue"><a href="http://conf.researchr.org/track/pldi-ecoop-2017/SOAP-2017-papers">SOAP</a></p>
+				<p class="gk-publication-authors">George Balatsouras, Kostas Ferles, George Kastrinis, Yannis Smaragdakis</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">June 2017</time>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="http://plast-lab.github.io/feb16-seminar/">Datalog &amp; the DOOP framework</a></h3>
+				<p class="gk-publication-venue">1st PLAST-seminar · <a href="http://plast-lab.github.io/">PLAST Lab</a></p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">February 2016</time>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/reflection-aplas15.pdf">More Sound Static Handling of Java Reflection</a></h3>
+				<p class="gk-publication-venue"><a href="http://pl.postech.ac.kr/aplas2015/">APLAS</a></p>
+				<p class="gk-publication-authors">Yannis Smaragdakis, George Balatsouras, George Kastrinis, Martin Bravenboer</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">November 2015</time>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/introspective-pldi14.pdf">Introspective Analysis: Context-Sensitivity, Across the Board</a></h3>
+				<p class="gk-publication-venue"><a href="http://conferences.inf.ed.ac.uk/pldi2014/">PLDI</a></p>
+				<p class="gk-publication-authors">Yannis Smaragdakis, George Kastrinis, George Balatsouras</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">June 2014</time>
+				<ul class="gk-resources" aria-label="Related resources">
+							<li><a href="http://cgi.di.uoa.gr/~smaragd/pldi14ae/pldi14-ae.tgz" title="Artifact"><img src="img/file-c.svg" alt="Artifact"></a></li>
+						</ul>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/oopsla2013-set-based.pdf">Set-Based Pre-Processing for Points-To Analysis</a></h3>
+				<p class="gk-publication-venue"><a href="http://splashcon.org/2013/cfp/618">OOPSLA</a></p>
+				<p class="gk-publication-authors">Yannis Smaragdakis, George Balatsouras, George Kastrinis</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">October 2013</time>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/pldi246-kastrinis.pdf">Hybrid Context-Sensitivity for Points-To Analysis</a></h3>
+				<p class="gk-publication-venue"><a href="http://pldi2013.ucombinator.org/">PLDI</a></p>
+				<p class="gk-publication-authors">George Kastrinis, Yannis Smaragdakis</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">June 2013</time>
+				<ul class="gk-resources" aria-label="Related resources">
+							<li><a href="https://gkastrinis.github.io/pdf/pldi2013-hybrid.pdf" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
+							<li><a href="https://gkastrinis.github.io/pdf/pldi2013-hybrid-poster.pdf" title="Poster"><img src="img/poster-c.svg" alt="Poster"></a></li>
+						</ul>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/cc13-exceptions.pdf">Efficient and Effective Handling of Exceptions in Java Points-To Analysis</a></h3>
+				<p class="gk-publication-venue"><a href="http://www.etaps.org/index.php/2013/cc">CC</a></p>
+				<p class="gk-publication-authors">George Kastrinis, Yannis Smaragdakis</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">March 2013</time>
+				<ul class="gk-resources" aria-label="Related resources">
+							<li><a href="https://gkastrinis.github.io/pdf/cc13-exceptions-slides.pdf" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
+						</ul>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/softlab_2012.pdf">Pointer Analysis in 10 Rules</a></h3>
+				<p class="gk-publication-venue">10th PL-seminar · <a href="http://www.softlab.ntua.gr/">SoftLab</a></p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">December 2012</time>
+			</div>
+		</article>
+		<article class="gk-publication gk-thesis">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/MSc_Thesis.pdf">The Role of Exceptions in Static Program Analysis for Java</a></h3>
+				<p class="gk-publication-venue"><a href="http://www.di.uoa.gr/">M.Sc. Thesis</a></p>
+				<p class="gk-publication-authors">George Kastrinis</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">July 2012</time>
+			</div>
+		</article>
+		<article class="gk-publication">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/setn2012.pdf">Constraint Propagation as the Core of Local Search</a></h3>
+				<p class="gk-publication-venue"><a href="http://setn2012.ucg.gr/index.php/en/">SETN</a></p>
+				<p class="gk-publication-authors">Nikolaos Pothitos, George Kastrinis, Panagiotis Stamatopoulos</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">May 2012</time>
+			</div>
+		</article>
+		<article class="gk-publication gk-thesis">
+			<div class="gk-publication-main">
+				<h3><a href="https://gkastrinis.github.io/pdf/BSc_Thesis.pdf">Local Search Algorithms in Constraint Satisfaction Problems</a></h3>
+				<p class="gk-publication-venue"><a href="http://www.di.uoa.gr/">B.Sc. Thesis</a></p>
+				<p class="gk-publication-authors">George Kastrinis</p>
+			</div>
+			<div class="gk-publication-meta">
+				<time class="gk-publication-date">November 2011</time>
+			</div>
+		</article>
 		</div>
-		<div class="gk-timeline-content gk-me">
-			<p>PhD from the <a href="https://en.uoa.gr/">University of Athens</a>, Greece, with Prof. <a href="https://yanniss.github.io/">Yannis Smaragdakis</a> @ <a href="https://plast-lab.github.io/">PLaST</a>.</p>
-			<p>Research Collaborators: <a href="https://borderpolar.com/about/">Anastasis Antoniadis</a>, <a href="https://gfour.github.io/">George Fourtounis</a>, <a href="https://www.linkedin.com/in/nevillegrech/">Neville Grech</a>, <a href="https://github.com/ppath">Petros Pathoulas</a>, <a href="https://www.linkedin.com/in/saiko/">Kostas Saidis</a>, Sifis Lagouvardos</p>
-		</div>
+	</section>
 	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/rel-sigmod-pods25.pdf">Rel: A Programming Language for Relational Data</a></h2>
-			<h3><a href="https://2025.sigmod.org/">SIGMOD/PODS</a></h3>
-			<p>Molham Aref, Paolo Guagliardo, George Kastrinis, Leonid Libkin, Victor Marsault, Wim Martens, Mary McGrath, Filip Murlak, Nathaniel Nystrom, Liat Peterfreund, Allison Rogers, Cristina Sirangelo, Domagoj Vrgoc, David Zhao, Abdul Zreika</p>
-			<span class="gk-date">June 2025</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-location">
-			<img src="img/location.svg" alt="Location">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><img src="img/coder.png" style="height: 64px; display: block-inline;"/></h2>
-			<p class="gk-logo-row">
-				<a class="gk-logo gk-logo-rel" href="https://www.relational.ai/">
-					<picture>
-						<source srcset="img/relationalai-logo-dark.svg" media="(prefers-color-scheme: dark)">
-						<img src="img/relationalai-logo-light.svg" alt="relationalAI">
-					</picture>
-				</a>
-			</p>
-			<span class="gk-date">Sep 2021 - Present</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-talk">
-			<img src="img/talk.svg" alt="Movie">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/PhD_Thesis.pdf">Explorations in Static Pointer Analysis: Adaptive Scalability and Strong Guarantees</a></h2>
-			<h3>Ph.D. Dissertation</h3>
-			<ul class="gk-resources" aria-label="Related resources">
-				<li><a href="https://gkastrinis.github.io/pdf/PhD_Thesis.pdf" title="Thesis"><img src="img/phd.png" alt="Thesis"></a></li>
-				<li><a href="https://docs.google.com/presentation/d/1IcJ2ctnoRpnc52nn0mYBwtjxpFEPE_ht6xj_BJDk9NE/edit?usp=sharing" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
-				<li><a href="https://youtu.be/pjSjyGaO5WI" title="Video"><img src="img/youtube.png" alt="Video"></a></li>
-			</ul>
-			<span class="gk-date">Jul 2020</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-location">
-			<img src="img/location.svg" alt="Location">
-		</div>
-		<div class="gk-timeline-content">
-			<h2>Greek Army Service</h2>
-			<p><a href="http://www.army.gr/en"><img src="img/army.png" alt="Picture"></a></p>
-			<span class="gk-date">May 2019 - Feb 2020</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/ecoop18-sound-may-preprint.pdf">Defensive Points-To Analysis: Effective Soundness via Laziness</a></h2>
-			<h3><a href="https://2018.ecoop.org/home">ECOOP</a></h3>
-			<p>Yannis Smaragdakis, George Kastrinis</p><p><img src="img/award.png" title="Distinguished Paper Award" alt="Picture"></p>
-			<span class="gk-date">Jul 2018</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/ecoop18-string-coloring-preprint.pdf">Efficient Reflection String Analysis via Graph Coloring</a></h2>
-			<h3><a href="https://2018.ecoop.org/home">ECOOP</a></h3>
-			<p>Neville Grech, George Kastrinis, Yannis Smaragdakis</p>
-			<ul class="gk-resources" aria-label="Related resources">
-				<li><a href="https://gkastrinis.github.io/pdf/ecoop18-coloring.pdf" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
-			</ul>
-			<span class="gk-date">Jul 2018</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/issta18main-p92-p-17d2c7f-36963-final.pdf">Static Analysis of Java Dynamic Proxies</a></h2>
-			<h3><a href="https://conf.researchr.org/home/issta-2018">ISSTA</a></h3>
-			<p>George Fourtounis, George Kastrinis, Yannis Smaragdakis</p>
-			<span class="gk-date">Jul 2018</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/must-alias-cc18.pdf">An Efficient Data Structure for Must-Alias Analysis</a></h2>
-			<h3><a href="https://cc-conference.github.io/18/">CC</a></h3>
-			<p>George Kastrinis, George Balatsouras, Kostas Ferles, Nefeli Prokopaki-Kostopoulou, Yannis Smaragdakis</p>
-			<ul class="gk-resources" aria-label="Related resources">
-				<li><a href="https://gkastrinis.github.io/pdf/cc2018-must.pdf" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
-			</ul>
-			<span class="gk-date">Feb 2018</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/must-alias-soap17.pdf">A Datalog Model of Must-Alias Analysis</a></h2>
-			<h3><a href="http://conf.researchr.org/track/pldi-ecoop-2017/SOAP-2017-papers">SOAP</a></h3>
-			<p>George Balatsouras, Kostas Ferles, George Kastrinis, Yannis Smaragdakis</p>
-			<span class="gk-date">Jun 2017</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-code">
-			<img src="img/bug.svg" alt="Bug">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gist.github.com/gkastrinis/0d05ab2f49ca67f18fc73c96e09f28d6">SSH Tunneling (a.k.a. Port Forwarding)</a></h2>
-			<span class="gk-date">Nov 2016</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-talk">
-			<img src="img/talk.svg" alt="Movie">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="http://plast-lab.github.io/feb16-seminar/">Datalog &amp; the DOOP framework</a></h2>
-			<h3>1st PLAST-seminar - <a href="http://plast-lab.github.io/">PLAST Lab</a></h3>
-			<span class="gk-date">Feb 2016</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-code">
-			<img src="img/bug.svg" alt="Bug">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gist.github.com/gkastrinis/90045828689761326c13">Tablet as second PC monitor</a></h2>
-			<span class="gk-date">Jan 2016</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-code">
-			<img src="img/bug.svg" alt="Bug">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gist.github.com/gkastrinis/22c27578cfa093837880">Undefined behavior & sequence points</a></h2>
-			<span class="gk-date">Nov 2015</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/reflection-aplas15.pdf">More Sound Static Handling of Java Reflection</a></h2>
-			<h3><a href="http://pl.postech.ac.kr/aplas2015/">APLAS</a></h3>
-			<p>Yannis Smaragdakis, George Balatsouras, George Kastrinis, Martin Bravenboer</p>
-			<span class="gk-date">Nov 2015</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-location">
-			<img src="img/location.svg" alt="Location">
-		</div>
-		<div class="gk-timeline-content">
-			<h2>Internship</h2>
-			<p class="gk-logo-row"><a class="gk-logo gk-logo-badge" href="http://research.microsoft.com/"><img src="img/msr.jpg" alt="Microsoft Research"></a></p>
-			<span class="gk-date">Jul-Oct 2014</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/introspective-pldi14.pdf">Introspective Analysis: Context-Sensitivity, Across the Board</a></h2>
-			<h3><a href="http://conferences.inf.ed.ac.uk/pldi2014/">PLDI</a></h3>
-			<p>Yannis Smaragdakis, George Kastrinis, George Balatsouras</p>
-			<ul class="gk-resources" aria-label="Related resources">
-				<li><a href="http://cgi.di.uoa.gr/~smaragd/pldi14ae/pldi14-ae.tgz" title="Artifact"><img src="img/file-c.svg" alt="Artifact"></a></li>
-			</ul>
-			<span class="gk-date">Jun 2014</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/oopsla2013-set-based.pdf">Set-Based Pre-Processing for Points-To Analysis</a></h2>
-			<h3><a href="http://splashcon.org/2013/cfp/618">OOPSLA</a></h3>
-			<p>Yannis Smaragdakis, George Balatsouras, George Kastrinis</p>
-			<span class="gk-date">Oct 2013</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-location">
-			<img src="img/location.svg" alt="Location">
-		</div>
-		<div class="gk-timeline-content">
-			<h2>Internship</h2>
-			<p class="gk-logo-row"><a class="gk-logo gk-logo-badge" href="http://www.logicblox.com/"><img src="img/logicblox.png" alt="LogicBlox"></a></p>
-			<span class="gk-date">Jun-Oct 2013</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/pldi246-kastrinis.pdf">Hybrid Context-Sensitivity for Points-To Analysis</a></h2>
-			<h3><a href="http://pldi2013.ucombinator.org/">PLDI</a></h3>
-			<p>George Kastrinis, Yannis Smaragdakis</p>
-			<ul class="gk-resources" aria-label="Related resources">
-				<li><a href="https://gkastrinis.github.io/pdf/pldi2013-hybrid.pdf" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
-				<li><a href="https://gkastrinis.github.io/pdf/pldi2013-hybrid-poster.pdf" title="Poster"><img src="img/poster-c.svg" alt="Poster"></a></li>
-			</ul>
-			<span class="gk-date">Jun 2013</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/cc13-exceptions.pdf">Efficient and Effective Handling of Exceptions in Java Points-To Analysis</a></h2>
-			<h3><a href="http://www.etaps.org/index.php/2013/cc">CC</a></h3>
-			<p>George Kastrinis, Yannis Smaragdakis</p>
-			<ul class="gk-resources" aria-label="Related resources">
-				<li><a href="https://gkastrinis.github.io/pdf/cc13-exceptions-slides.pdf" title="Slides"><img src="img/slides-c.svg" alt="Slides"></a></li>
-			</ul>
-			<span class="gk-date">Mar 2013</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/MSc_Thesis.pdf">The Role of Exceptions in Static Program Analysis for Java</a></h2>
-			<h3><a href="http://www.di.uoa.gr/">M.Sc. Thesis</a></h3>
-			<p>George Kastrinis</p>
-			<span class="gk-date">Jul 2012</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/setn2012.pdf">Constraint Propagation as the Core of Local Search</a></h2>
-			<h3><a href="http://setn2012.ucg.gr/index.php/en/">SETN</a></h3>
-			<p>Nikolaos Pothitos, George Kastrinis, Panagiotis Stamatopoulos</p>
-			<span class="gk-date">May 2012</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-talk">
-			<img src="img/talk.svg" alt="Movie">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/softlab_2012.pdf">Pointer Analysis in 10 Rules</a></h2>
-			<h3>10th PL-seminar - <a href="http://www.softlab.ntua.gr/">SoftLab</a></h3>
-			<span class="gk-date">Dec 2012</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-talk">
-			<img src="img/talk.svg" alt="Movie">
-		</div>
-		<div class="gk-timeline-content">
-			<h2>Web Development Tutorial</h2>
-			<h3><a href="https://foss.uoa.gr/">FOSS UoA</a></h3>
-			<p>PHP - PHP, MySQL</p>
-			<ul class="gk-resources" aria-label="Related resources">
-				<li><a href="https://gkastrinis.github.io/pdf/foss-uoa/foss_web_pt1__2011_12_09.zip" title="Part 1 files"><img src="img/file-c.svg" alt="Part 1 files"></a></li>
-				<li><a href="https://gkastrinis.github.io/pdf/foss-uoa/foss_web_pt2__2011_12_16.zip" title="Part 2 files"><img src="img/file-c.svg" alt="Part 2 files"></a></li>
-			</ul>
-			<span class="gk-date">Dec 2011</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-pub">
-			<img src="img/pub.svg" alt="Picture">
-		</div>
-		<div class="gk-timeline-content">
-			<h2><a href="https://gkastrinis.github.io/pdf/BSc_Thesis.pdf">Local Search Algorithms in Constraint Satisfaction Problems</a></h2>
-			<h3><a href="http://www.di.uoa.gr/">B.Sc. Thesis</a></h3>
-			<p>George Kastrinis</p>
-			<span class="gk-date">Nov 2011</span>
-		</div>
-	</div>
-
-	<div class="gk-timeline-block">
-		<div class="gk-timeline-img gk-talk">
-			<img src="img/talk.svg" alt="Movie">
-		</div>
-		<div class="gk-timeline-content">
-			<h2>Web Development Tutorial</h2>
-			<h3><a href="https://foss.uoa.gr/">FOSS UoA</a></h3>
-			<p>CSS - PHP, MySQL</p>
-			<ul class="gk-resources" aria-label="Related resources">
-				<li><a href="https://gkastrinis.github.io/pdf/foss-uoa/foss_css_27-11-2009.zip" title="CSS files"><img src="img/file-c.svg" alt="CSS files"></a></li>
-				<li><a href="https://gkastrinis.github.io/pdf/foss-uoa/foss_mysql_11-12-2009.zip" title="MySQL files"><img src="img/file-c.svg" alt="MySQL files"></a></li>
-			</ul>
-			<span class="gk-date">Dec 2009</span>
-		</div>
-	</div>
-</section>
+</main>
+<a class="gk-back-to-top" href="#top" aria-label="Back to top" title="Back to top">
+	<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5 4.5 12.5l1.4 1.4 5.1-5.1V20h2V8.8l5.1 5.1 1.4-1.4L12 5z"/></svg>
+</a>
 </body>
 </html>
