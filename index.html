@@ -20,6 +20,7 @@
 		<a href="#about">About</a>
 		<a href="#projects">Projects</a>
 		<a href="#publications">Publications</a>
+		<a href="pdf/gkastrinis.pdf">CV</a>
 	</nav>
 </header>
 
@@ -29,7 +30,7 @@
 			<h1>Senior Software Engineer · Compiler Engineering &amp; Programming Languages</h1>
 			<div class="gk-about-copy">
 				<p>I’m a senior software engineer specializing in programming languages, compiler engineering, and language infrastructure, with over five years of industry experience at <a href="https://www.relational.ai/">RelationalAI</a>, where I have worked since September 2021.</p>
-				<p>At RelationalAI, I work on PyRel, its Python library and DSL, and on Rel itself. My work spans Python language syntax and semantics, compilation into an internal metamodel IR, and compiler frontend engineering in C++ with ANTLR. I also contribute to Rel’s language design. The Rel paper was recognized with the 2026 SIGMOD Research Highlight Award.</p>
+				<p>My work spans the development of PyRel, RelationalAI’s Python library and DSL, including language syntax and semantics and compilation into an internal metamodel IR, as well as compiler frontend engineering for Rel in C++ using ANTLR. I also contribute to Rel’s language design. The paper, <a href="https://gkastrinis.github.io/pdf/rel-sigmod-pods25.pdf">Rel: A Programming Language for Relational Data</a>, was selected for the 2026 SIGMOD Research Highlight Award.</p>
 				<p>I have a PhD from the <a href="https://en.uoa.gr/">University of Athens</a>, where my research focused on static program analysis, programming languages, and Datalog-based specifications. I worked with Prof. <a href="https://yanniss.github.io/">Yannis Smaragdakis</a> at <a href="https://plast-lab.github.io/">PLaST</a>.</p>
 				<p class="gk-about-links"><a href="https://www.linkedin.com/in/george-kastrinis/">LinkedIn</a><span aria-hidden="true"> · </span><a href="pdf/gkastrinis.pdf">CV</a><span aria-hidden="true"> · </span><a href="https://github.com/gkastrinis">GitHub</a></p>
 			</div>
@@ -45,7 +46,7 @@
 				<article class="gk-project">
 					<h3>PyRel: Python Library &amp; Language Frontend <span class="gk-project-status">· Industry work</span></h3>
 					<p class="gk-project-summary">PyRel is RelationalAI’s Python library, exposing Rel’s programming abstractions through a Python DSL.</p>
-					<p>I took ownership of the frontend following its initial development. My work includes evolving the DSL syntax and language constructs, defining their semantics, compiling the DSL into RelationalAI’s internal metamodel IR, and working on IR semantics.</p>
+					<p>I took ownership of the frontend following its initial development. My work includes evolving the DSL syntax and language constructs, defining their semantics, compiling them into RelationalAI's internal metamodel IR, and working on IR semantics.</p>
 					<p class="gk-project-tech">Python · DSL design · Language semantics · Intermediate representations</p>
 				</article>
 				<article class="gk-project">
@@ -55,12 +56,12 @@
 					<p class="gk-project-tech">C++ · ANTLR · Protobuf · Julia</p>
 				</article>
 				<article class="gk-project gk-project-compact">
-					<h3><a href="https://github.com/gkastrinis/panda">paNda</a> <span class="gk-project-status">· Prototype · On hold</span></h3>
+					<h3><a href="https://github.com/gkastrinis/panda">paNda</a> <span class="gk-project-status">· Research prototype</span></h3>
 					<p>An experimental parser and compiler for a Datalog dialect with richer orchestration capabilities, intended to emit <a href="https://www.souffle-lang.com/">Soufflé</a> code.</p>
 					<p class="gk-project-tech">Datalog · Soufflé</p>
 				</article>
 				<article class="gk-project gk-project-compact">
-					<h3><a href="https://github.com/gkastrinis/jfactor">jFactor</a> <span class="gk-project-status">· Prototype · On hold</span></h3>
+					<h3><a href="https://github.com/gkastrinis/jfactor">jFactor</a> <span class="gk-project-status">· Research prototype</span></h3>
 					<p>An experimental, Soot-like tool for extracting facts from Java bytecode for downstream program analysis. Its core logic was written in Datalog.</p>
 					<p class="gk-project-tech">Java bytecode · Datalog</p>
 				</article>
@@ -69,7 +70,7 @@
 	<section class="gk-publications-section" id="publications">
 		<h2>Publications</h2>
 		<div class="gk-publication-list">
-		<article class="gk-publication">
+		<article class="gk-publication gk-awarded">
 			<div class="gk-publication-main">
 				<h3><a href="https://gkastrinis.github.io/pdf/rel-sigmod-pods25.pdf">Rel: A Programming Language for Relational Data</a><span class="gk-publication-award-separator" aria-hidden="true"> · </span><span class="gk-publication-award-label"><img class="gk-publication-award" src="img/award.png" alt="">2026 SIGMOD Research Highlight Award</span></h3>
 				<p class="gk-publication-venue"><a href="https://2025.sigmod.org/">SIGMOD/PODS</a></p>
@@ -79,7 +80,7 @@
 				<time class="gk-publication-date">June 2025</time>
 			</div>
 		</article>
-		<article class="gk-publication gk-thesis">
+		<article class="gk-publication">
 			<div class="gk-publication-main">
 				<h3><a href="https://gkastrinis.github.io/pdf/PhD_Thesis.pdf">Explorations in Static Pointer Analysis: Adaptive Scalability and Strong Guarantees</a></h3>
 				<p class="gk-publication-venue"><a href="http://www.di.uoa.gr/">Ph.D. Dissertation</a></p>
@@ -93,7 +94,7 @@
 						</ul>
 			</div>
 		</article>
-		<article class="gk-publication">
+		<article class="gk-publication gk-awarded">
 			<div class="gk-publication-main">
 				<h3><a href="https://gkastrinis.github.io/pdf/ecoop18-sound-may-preprint.pdf">Defensive Points-To Analysis: Effective Soundness via Laziness</a><span class="gk-publication-award-separator" aria-hidden="true"> · </span><span class="gk-publication-award-label"><img class="gk-publication-award" src="img/award.png" alt="">Distinguished Paper Award</span></h3>
 				<p class="gk-publication-venue"><a href="https://2018.ecoop.org/home">ECOOP</a></p>
@@ -227,7 +228,7 @@
 				<time class="gk-publication-date">December 2012</time>
 			</div>
 		</article>
-		<article class="gk-publication gk-thesis">
+		<article class="gk-publication">
 			<div class="gk-publication-main">
 				<h3><a href="https://gkastrinis.github.io/pdf/MSc_Thesis.pdf">The Role of Exceptions in Static Program Analysis for Java</a></h3>
 				<p class="gk-publication-venue"><a href="http://www.di.uoa.gr/">M.Sc. Thesis</a></p>
@@ -247,7 +248,7 @@
 				<time class="gk-publication-date">May 2012</time>
 			</div>
 		</article>
-		<article class="gk-publication gk-thesis">
+		<article class="gk-publication">
 			<div class="gk-publication-main">
 				<h3><a href="https://gkastrinis.github.io/pdf/BSc_Thesis.pdf">Local Search Algorithms in Constraint Satisfaction Problems</a></h3>
 				<p class="gk-publication-venue"><a href="http://www.di.uoa.gr/">B.Sc. Thesis</a></p>
@@ -261,6 +262,9 @@
 	</section>
 	</div>
 </main>
+<footer class="gk-site-footer gk-container">
+	<p><a href="https://www.linkedin.com/in/george-kastrinis/">LinkedIn</a><span aria-hidden="true"> · </span><a href="pdf/gkastrinis.pdf">CV</a><span aria-hidden="true"> · </span><a href="https://github.com/gkastrinis">GitHub</a></p>
+</footer>
 <a class="gk-back-to-top" href="#top" aria-label="Back to top" title="Back to top">
 	<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5 4.5 12.5l1.4 1.4 5.1-5.1V20h2V8.8l5.1 5.1 1.4-1.4L12 5z"/></svg>
 </a>

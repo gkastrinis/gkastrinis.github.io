@@ -14,7 +14,7 @@ html * {
 	--gk-card-shadow: 0 10px 28px rgba(15, 23, 42, 0.14);
 	--gk-card-shadow-hover: 0 14px 34px rgba(15, 23, 42, 0.18);
 	--gk-card-title: #303e49;
-	--gk-thesis-bg: #f7f9fc;
+	--gk-award-bg: #f7f9fc;
 	--gk-card-arrow: #ffffff;
 	--gk-date-color: #3f4d5a;
 	--gk-date-opacity: 0.85;
@@ -40,7 +40,7 @@ html * {
 		--gk-card-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
 		--gk-card-shadow-hover: 0 14px 34px rgba(0, 0, 0, 0.5);
 		--gk-card-title: #e9eef5;
-		--gk-thesis-bg: #303b48;
+		--gk-award-bg: #303b48;
 		--gk-card-arrow: #1f252c;
 		--gk-date-color: #d6deea;
 		--gk-date-opacity: 0.78;
@@ -172,6 +172,18 @@ a {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 1.4em;
+}
+
+.gk-site-footer {
+	margin-top: .75em;
+	margin-bottom: 1.5em;
+	padding-top: 1.2em;
+	border-top: 1px solid var(--gk-card-border);
+	text-align: center;
+}
+
+.gk-site-footer p {
+	margin: 0;
 }
 
 .gk-page-sections {
@@ -336,10 +348,10 @@ a {
 	border-top: 1px solid var(--gk-card-border);
 }
 
-.gk-publication.gk-thesis {
+.gk-publication.gk-awarded {
 	padding-right: .8em;
 	padding-left: .8em;
-	background: var(--gk-thesis-bg);
+	background: var(--gk-award-bg);
 	border-radius: 6px 6px 0 0;
 }
 
